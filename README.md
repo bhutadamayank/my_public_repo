@@ -19,7 +19,7 @@ Searching for: attention is all you need
 Python ≥ 3.11.
 
 ```bash
-git clone <this repo> && cd My-Repository-
+git clone https://github.com/bhutadamayank/my_public_repo && cd my_public_repo
 pip install -e .          # installs the `paperfetch` command (only dependency: requests)
 paperfetch init           # writes ~/.config/paperfetch/config.toml — put your e-mail in it
 paperfetch check          # on campus Wi-Fi: confirms the publisher sees your institution
